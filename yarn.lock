@@ -9044,10 +9044,10 @@ possible-typed-array-names@^1.0.0:
   resolved "https://registry.yarnpkg.com/possible-typed-array-names/-/possible-typed-array-names-1.0.0.tgz#89bb63c6fada2c3e90adc4a647beeeb39cc7bf8f"
   integrity sha512-d7Uw+eZoloe0EHDIYoe+bQ5WXnGMOpmiZFTuMWCwpjzzkL2nTjcKiAk4hh8TjnGye2TwWOk3UXucZ+3rbmBa8Q==
 
-postcode-validator@^3.13.3:
-  version "3.13.3"
-  resolved "https://registry.yarnpkg.com/postcode-validator/-/postcode-validator-3.13.3.tgz#f0f591ab159428fdca83d9495e74c971146bc08a"
-  integrity sha512-XUlCjjA5pstPebXtEYuNfCWBW2RRWzjUTQzRCVmK/lXOCYHR6WRKRnDETK3/gwDmXrxWNURfv75EBf3K7XnHig==
+postcode-validator@^3.15.1:
+  version "3.15.1"
+  resolved "https://registry.yarnpkg.com/postcode-validator/-/postcode-validator-3.15.1.tgz#e2d2c447dd00d9deb83f95a32fdcbc33437683ec"
+  integrity sha512-N1De8uhhLUv/5WEZ1clz7x/0NiqPu1VLK9ofwn2aqx1UuNS14Ngtw63aI1768nB7OqsV+GyD0v1WbwT1s8374A==
 
 postcss-attribute-case-insensitive@^5.0.0:
   version "5.0.0"
